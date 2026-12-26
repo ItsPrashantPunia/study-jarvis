@@ -59,6 +59,49 @@ service cloud.firestore {
       allow create, update: if own(uid) && rankMatches(uid,request.resource.data);
       allow delete: if false;
     }
+    function validName(n) {
+      return n is string && n.matches('[a-z][a-z0-9_]{2,19}')
+        && !(n in ['admin','support','studyjarvis','jarvis','ember','owner','moderator','system','official']);
+    }
+    match /handles/{uid} {
+      allow get: if registered();
+      allow create: if registered() && own(uid)
+        && request.resource.data.keys().hasOnly(['name']) && validName(request.resource.data.name)
+        && getAfter(/databases/$(database)/documents/usernames/$(request.resource.data.name)).data.uid == uid;
+    }
+    match /usernames/{name} {
+      allow get: if registered();
+      allow create: if registered() && validName(name) && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid
+        && getAfter(/databases/$(database)/documents/handles/$(request.auth.uid)).data.name == name;
+    }
+    function newRequest(d,cid) {
+      return d.keys().hasOnly(['members','from','to','state']) && d.state == 'pending' &&
+        d.from == request.auth.uid && d.to is string && d.from != d.to &&
+        d.members is list && d.members.size() == 2 && d.members.hasAll([d.from,d.to]) &&
+        d.members[0] < d.members[1] && cid == d.members[0] + '.' + d.members[1] &&
+        exists(/databases/$(database)/documents/handles/$(d.from)) &&
+        exists(/databases/$(database)/documents/handles/$(d.to));
+    }
+    function chatMember(cid) {
+      let d = get(/databases/$(database)/documents/connections/$(cid)).data;
+      return d.state == 'accepted' && request.auth.uid in d.members;
+    }
+    match /connections/{cid} {
+      allow read: if registered() && request.auth.uid in resource.data.members;
+      allow create: if registered() && newRequest(request.resource.data,cid);
+      allow update: if registered() && request.auth.uid == resource.data.to &&
+        resource.data.state == 'pending' && request.resource.data.state == 'accepted' &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['state']);
+      allow delete: if registered() && resource.data.state == 'pending' && request.auth.uid in resource.data.members;
+      match /messages/{mid} {
+        allow read: if registered() && chatMember(cid);
+        allow create: if registered() && chatMember(cid) &&
+          request.resource.data.keys().hasOnly(['author','at','body']) &&
+          request.resource.data.author == request.auth.uid && request.resource.data.at == request.time &&
+          request.resource.data.body is string && request.resource.data.body.size() > 0 && request.resource.data.body.size() <= 1500;
+      }
+    }
     match /{document=**} { allow read, write: if false; }
   }
 }
