@@ -1,9 +1,43 @@
-# Ember
+# Ember for Android
 
-CGC University Mohali · B.Tech Cyber Security · Semester 2
+An independent student app for CGC University, Mohali. See your next class, track attendance and pick up where you left off in your syllabus. Built by Prashant Punia.
 
-Made by Prashant. The app uses Google sign-in and the existing Firebase project. Your personal syllabus and notes are private to your account and the designated owner; classmates see only leaderboard profiles and completion percentages. Friend requests and messages are accessible only to authorized participants.
+**[Download Ember 1.0 for Android](https://itsprashantpunia.github.io/study-jarvis/Ember-1.0.apk)** · [Visit the download page](https://itsprashantpunia.github.io/study-jarvis/) · Android 9 or newer
 
-Install on Windows or Android using your browser's **Install app** action. The previous Study Jarvis URL and install identity are preserved.
+Open the signed APK on your phone. If you have Ember Next 0.9, choose Update to keep your saved records. If you used the old Study Jarvis web app, keep a copy of your notes. Browser data does not transfer to Android.
 
-The deployed files are static production assets. Source is available in source.zip.
+## Inside Ember
+
+- Sign in on the CGC website or explore the app with sample data.
+- Compare each subject with one goal, set to 75% by default. Overall attendance averages available subject percentages equally.
+- Review the timetable, notices, marks, trends and a shareable PDF report when CGC provides data.
+- Work through 348 topics, take notes, practise recall and run a focus timer. Some syllabus outlines are provisional.
+- Ask the offline study helper about saved information or chat with a paired phone over Bluetooth.
+- Join the optional leaderboard to compare overall percentages with other participants.
+
+## Screenshots
+
+These are full screens captured from the app interface using sample records. Tap an image to enlarge it.
+
+<a href="screens/dashboard.png"><img alt="Today" src="screens/dashboard.png" width="219"></a>
+<a href="screens/overview.png"><img alt="Attendance" src="screens/overview.png" width="219"></a>
+<a href="screens/night.png"><img alt="Dark mode" src="screens/night.png" width="219"></a>
+<a href="screens/library.png"><img alt="Study" src="screens/library.png" width="219"></a>
+<a href="screens/completed.png"><img alt="Topic checklist" src="screens/completed.png" width="219"></a>
+<a href="screens/leaderboard.png"><img alt="Leaderboard" src="screens/leaderboard.png" width="219"></a>
+<a href="screens/routine.png"><img alt="Timetable" src="screens/routine.png" width="219"></a>
+<a href="screens/chat.png"><img alt="Study helper" src="screens/chat.png" width="219"></a>
+<a href="screens/menu.png"><img alt="Quick actions" src="screens/menu.png" width="219"></a>
+<a href="screens/login.png"><img alt="Welcome" src="screens/login.png" width="219"></a>
+<a href="screens/connecting.png"><img alt="Connecting to CGC" src="screens/connecting.png" width="219"></a>
+<a href="screens/details-dark.png"><img alt="Full attendance report" src="screens/details-dark.png" width="219"></a>
+
+## Privacy
+
+Your CGC sign-in happens on the university site. The app stores academic records encrypted on your phone. The optional Supabase leaderboard receives a random installation token, semester, display name and overall score. Other participants see rank, name and percentage only. Names and scores are self-reported. Anyone can join, so use a nickname you are comfortable sharing. Leave from the same installation to delete your entry. Inactive entries disappear after 30 days.
+
+This release replaces Study Jarvis. Ember is independent of CGC. The portal remains the official record.
+
+APK SHA-256 `9638848F1CADBE00166A7CF34070D9FEF092B36E518B896EB3A25B062FFBCB16`
+
+© Prashant Punia. All rights reserved. This repository distributes the Android release and its download page.
