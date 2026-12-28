@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Ember for CGC students. See today's classes, track attendance and study from your syllabus in one independent Android app.">
-<meta name="theme-color" content="#fbfaf7">
-<title>Ember — Your semester, at a glance</title>
+<meta name="description" content="Download Ember Next 1.0 for CGC students. See today's classes, track attendance and study from your syllabus in one independent Android app.">
+<meta name="theme-color" content="#fffaf5">
+<title>Ember Next 1.0 for Android · CGC students</title>
 <link rel="icon" href="favicon.svg">
 <style>
 *{box-sizing:border-box}
@@ -52,54 +52,144 @@ footer{border-top:1px solid var(--edge);color:var(--faint);font-size:13px;flex-w
 @media(max-width:690px){.hero,.features,.guide{grid-template-columns:1fr}.hero{padding:52px 0 28px;gap:44px}.stack{width:min(94%,380px);margin:auto}.features{margin-bottom:64px}.gallery{grid-template-columns:repeat(2,1fr);gap:22px 12px;margin-bottom:58px}.guide{gap:16px}.links{gap:15px}.links a{font-size:13px}h1{font-size:clamp(45px,11.6vw,66px)}.logo{font-size:21px}.logo img{width:32px}figure img{border-radius:13px}}
 @media(prefers-color-scheme:dark){:root{--paper:#101113;--panel:#171819;--ink:#faf9f6;--edge:#343536;--faint:#bdc0c5;--accent:#ff9969;--glow:#86451c}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+:root{--paper:#fffaf5;--ink:#2b190f;--faint:#705748;--edge:#eddaca;--accent:#b23e09;--glow:#ffc995;--soft:#ffeddb}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+.logo{letter-spacing:-1.3px}.logo img{border-radius:12px}
+.links{gap:28px}.links a{text-underline-offset:4px}
+.hero{padding:46px 0 62px}
+h1 em{font-style:normal;color:var(--accent)}
+.cta{background:#bd4106;color:white;box-shadow:0 6px 18px #bb471124;justify-content:center;gap:14px}
+.cta:hover{background:#a23804}
+.meta{font-size:13px;flex-wrap:wrap;gap:5px 12px}
+.meta a{color:var(--accent);font-weight:650}
+.stack img{box-shadow:0 18px 48px #49230625}
+.stack img:first-child{right:3%;top:5%}
+.stack img:last-child{left:4%}
+.features{margin-bottom:82px;gap:32px}
+article{padding-top:22px}
+article>svg{width:42px;height:42px;display:block;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;background:var(--soft);padding:9px;border-radius:13px;margin-bottom:13px}
+#screens p{max-width:72ch}
+button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}
+.filters{display:flex;gap:6px;margin:24px 0;flex-wrap:wrap}
+.filters button{padding:10px 20px;border-radius:50px;font-weight:650;font-size:14px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.filters button:not([aria-pressed=true]):hover{background:var(--soft)}
+.gallery{margin:12px 0 30px;min-width:0}
+.gallery a{display:block;border-radius:20px;cursor:zoom-in}
+.gallery img{box-shadow:0 5px 20px #602a0009}
+figcaption{text-align:center}
+#screens{margin-bottom:70px}
+#screens .fine{font-size:13px;max-width:none}
+.guide>div{min-width:0}
+.guide .cta{margin:16px 0}
+dialog{border:0;background:transparent;padding:0;max-width:96vw;max-height:98dvh;color:white}
+dialog::backdrop{background:#140c08ed;backdrop-filter:blur(9px)}
+dialog img{width:auto;max-width:94vw;height:auto;max-height:calc(96dvh - 110px);margin:auto;display:block;border-radius:20px}
+dialog .tools{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0}
+dialog button{border-radius:50%;width:42px;height:42px;font-size:22px;background:#ffffff1e;line-height:1}
+dialog button:hover{background:#ffffff36}
+html:has(dialog[open]){overflow:hidden}
+:focus-visible{outline:3px solid #f7782e;outline-offset:4px}
+@media(min-width:691px) and (max-width:830px){.gallery{grid-template-columns:repeat(4,1fr)}.hero{grid-template-columns:1fr 1fr}.stack{margin:0}.cta{padding:15px 18px}.features{gap:18px}}
+@media(max-width:690px){header{padding:17px 0}.links{gap:16px}.hero{gap:34px;padding:42px 0 32px}.features{gap:18px;margin-bottom:52px}article>svg{float:left;margin:0 15px 5px 0}article h3{line-height:42px;font-size:19px}article p{clear:left}.stack{width:min(94%,345px)}.gallery{margin-bottom:20px}.filters button{padding:9px 16px}#screens{margin-bottom:44px}}
+@media(max-width:410px){.logo{gap:7px;font-size:19px}.links{gap:12px}.links a{font-size:12px}.links a:first-child{display:none}.cta{font-size:15px;padding:15px 18px}.meta{font-size:12px}.filters button{padding:9px 13px}.features h3{font-size:18px}}
+@media(prefers-color-scheme:dark){:root{--paper:#130f0d;--panel:#211a15;--ink:#fff8f2;--edge:#463328;--faint:#d9c5b6;--accent:#ff9c5e;--glow:#86451c;--soft:#3a2113}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header><a class="logo" href="./"><img src="favicon.svg" width="38" alt="">Ember</a><nav class="links"><a href="#screens">Screenshots</a><a href="#install">Install</a></nav></header>
+<header><a class="logo" href="./"><img src="favicon.svg" width="38" height="38" alt="">Ember Next</a><nav class="links"><a href="#features">Features</a><a href="#screens">Screenshots</a><a href="#install">Install</a></nav></header>
 <main>
 <section class="hero">
 <div><div class="eyebrow">For CGC students · Android</div>
-<h1>Your semester,<br>at a glance.</h1>
-<p class="intro">Check your attendance, find your next class and pick up the topic you left unfinished. Ember keeps your day and your study plan together.</p>
-<a href="Ember-1.1.apk" class="cta" download>Download Ember <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 17v4h18v-4"/></svg></a>
-<div class="meta">Version 1.1 · 1.36 MB · Android 9+</div></div>
-<div class="stack" aria-hidden="true"><img src="screens/night.png" alt=""><img src="screens/dashboard.png" alt=""></div>
+<h1>Your semester,<br><em>at a glance.</em></h1>
+<p class="intro">Check your attendance, see where your next class meets and pick up where you left off in your syllabus.</p>
+<a class="cta" href="https://github.com/ItsPrashantPunia/study-jarvis/releases/download/ember-next-v1.0/Ember-Next-1.0-prerelease.apk">Download Ember Next 1.0 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 17v4h18v-4"/></svg></a>
+<div class="meta"><a href="https://github.com/ItsPrashantPunia/study-jarvis/releases/tag/ember-next-v1.0">1.0 pre-release</a><span>Build 17 · 1.53 MB · Android 9+</span></div></div>
+<div class="stack" aria-hidden="true"><img width="390" style="height:auto" height="850" src="screens/night.png?v=17" alt=""><img width="390" style="height:auto" height="850" fetchpriority="high" src="screens/dashboard.png?v=17" alt=""></div>
 </section>
-<section class="features">
-<article><h3>Keep an eye on attendance</h3><p>See how each subject compares with your goal. Start at 75% or choose your own. Ember averages available subject percentages equally.</p></article>
-<article><h3>Study one topic at a time</h3><p>Follow 348 topics across 106 expandable chapters. Animated unit cards show your progress in each subject. Start a 25-minute session when you need to focus.</p></article>
-<article><h3>Bring your schedule along</h3><p>Ask the offline helper about tomorrow’s classes, check saved notices or chat with a classmate on a paired Bluetooth phone.</p></article>
+<section class="features" id="features" aria-label="Features">
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9h9ZM16 3.8a9 9 0 0 1 4.2 4.2H16Z"/></svg><h3>See your attendance</h3><p>Open the book on Today to see each subject. Your overall percentage gives every subject equal weight. The goal starts at 75% and you can change it.</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><h3>Study by subject</h3><p>Browse Semester 2 subjects, check off topics, save notes and start a 25-minute focus timer. Available topics depend on your programme and the syllabus CGC provides.</p></article>
+<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 18l-5 3V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H8ZM7 8h10M7 13h6"/></svg><h3>Ask with a tap</h3><p>Check today’s or tomorrow’s classes, read notices or pick a date to see attendance. Chat answers from saved CGC records and shows when they were updated.</p></article>
 </section>
-<section id="screens"><div class="eyebrow">Inside Ember</div><h2>Explore the app.</h2>
-<p>These previews use sample data and a simulated CGC sign-in form. Tap a screenshot to see the full screen.</p>
-<div class="gallery"><figure><a href="screens/dashboard.png"><img width="390" height="850" loading="lazy" src="screens/dashboard.png" alt="Today in Ember"></a><figcaption>Today</figcaption></figure>
-<figure><a href="screens/overview.png"><img width="390" height="850" loading="lazy" src="screens/overview.png" alt="Attendance in Ember"></a><figcaption>Attendance</figcaption></figure>
-<figure><a href="screens/night.png"><img width="390" height="850" loading="lazy" src="screens/night.png" alt="Dark mode in Ember"></a><figcaption>Dark mode</figcaption></figure>
-<figure><a href="screens/library.png"><img width="390" height="850" loading="lazy" src="screens/library.png" alt="Study in Ember"></a><figcaption>Study</figcaption></figure>
-<figure><a href="screens/units.png"><img width="390" height="850" loading="lazy" src="screens/units.png" alt="Unit picker in Ember"></a><figcaption>Unit picker</figcaption></figure>
-<figure><a href="screens/chapters.png"><img width="390" height="850" loading="lazy" src="screens/chapters.png" alt="Chapter progress in Ember"></a><figcaption>Chapter progress</figcaption></figure>
-<figure><a href="screens/completed.png"><img width="390" height="850" loading="lazy" src="screens/completed.png" alt="Topic checklist in Ember"></a><figcaption>Topic checklist</figcaption></figure>
-<figure><a href="screens/leaderboard.png"><img width="390" height="850" loading="lazy" src="screens/leaderboard.png" alt="Leaderboard in Ember"></a><figcaption>Leaderboard</figcaption></figure>
-<figure><a href="screens/routine.png"><img width="390" height="850" loading="lazy" src="screens/routine.png" alt="Timetable in Ember"></a><figcaption>Timetable</figcaption></figure>
-<figure><a href="screens/chat.png"><img width="390" height="850" loading="lazy" src="screens/chat.png" alt="Study helper in Ember"></a><figcaption>Study helper</figcaption></figure>
-<figure><a href="screens/menu.png"><img width="390" height="850" loading="lazy" src="screens/menu.png" alt="Quick actions in Ember"></a><figcaption>Quick actions</figcaption></figure>
-<figure><a href="screens/login.png"><img width="390" height="850" loading="lazy" src="screens/login.png" alt="Welcome in Ember"></a><figcaption>Welcome</figcaption></figure>
-<figure><a href="screens/form.png"><img width="390" height="850" loading="lazy" src="screens/form.png" alt="Sign-in form preview in Ember"></a><figcaption>Sign-in form preview</figcaption></figure>
-<figure><a href="screens/form-dark.png"><img width="390" height="850" loading="lazy" src="screens/form-dark.png" alt="Sign-in in dark mode in Ember"></a><figcaption>Sign-in in dark mode</figcaption></figure>
-<figure><a href="screens/connecting.png"><img width="390" height="850" loading="lazy" src="screens/connecting.png" alt="Connecting to CGC in Ember"></a><figcaption>Connecting to CGC</figcaption></figure>
-<figure><a href="screens/details-dark.png"><img width="390" height="1880" loading="lazy" src="screens/details-dark.png" alt="Full attendance report in Ember"></a><figcaption>Full attendance report</figcaption></figure></div></section>
-<section class="guide" id="install">
-<div><div class="eyebrow">Getting started</div><h2>Ready for class?</h2>
-<p>Open the <a href="Ember-1.1.apk" download>signed Android APK</a> on your phone. Choose Update if you have Ember Next 0.9 or 1.0. Open the sample dashboard to explore, or connect through CGC’s own sign-in fields inside Ember.</p>
-<p>Ember replaces the old Study Jarvis site. Keep a copy of your browser notes. They do not transfer to Android.</p></div>
+<section id="screens"><div class="eyebrow">Inside Ember Next</div><h2>Explore the app.</h2>
+<p>Tap any screenshot to enlarge it. These previews use sample records.</p>
+<div class="filters" role="group" aria-label="Screenshot categories" hidden><button>Today</button><button>Study</button><button>Tools</button></div>
+<div class="gallery">
+<figure><a href="screens/dashboard.png?v=17"><img src="screens/dashboard.png?v=17" alt="Today's attendance, next class and syllabus topics" width="390" height="850" loading="lazy"></a><figcaption>Today</figcaption></figure>
+<figure><a href="screens/overview.png?v=17"><img src="screens/overview.png?v=17" alt="Overall percentage, goal and subject chart" width="390" height="850" loading="lazy"></a><figcaption>Attendance</figcaption></figure>
+<figure><a href="screens/book.png?v=17"><img src="screens/book.png?v=17" alt="Expanded attendance card with white subject names in dark mode" width="390" height="850" loading="lazy"></a><figcaption>Subjects in dark mode</figcaption></figure>
+<figure><a href="screens/routine.png?v=17"><img src="screens/routine.png?v=17" alt="Daily timetable with rooms and class times" width="390" height="850" loading="lazy"></a><figcaption>Timetable</figcaption></figure>
+<figure><a href="screens/library.png?v=17"><img src="screens/library.png?v=17" alt="Study library with subject icons and progress" width="390" height="850" loading="lazy"></a><figcaption>Semester 2</figcaption></figure>
+<figure><a href="screens/chapters.png?v=17"><img src="screens/chapters.png?v=17" alt="Mathematics topics grouped by chapter" width="390" height="850" loading="lazy"></a><figcaption>Chapter checklist</figcaption></figure>
+<figure><a href="screens/units.png?v=17"><img src="screens/units.png?v=17" alt="Dark mode unit picker with progress rings" width="390" height="850" loading="lazy"></a><figcaption>Unit picker</figcaption></figure>
+<figure><a href="screens/focus.png?v=17"><img src="screens/focus.png?v=17" alt="25-minute focus timer" width="390" height="850" loading="lazy"></a><figcaption>Focus timer</figcaption></figure>
+<figure><a href="screens/chat.png?v=17"><img src="screens/chat.png?v=17" alt="A tap-only chat reply with subject percentages" width="390" height="850" loading="lazy"></a><figcaption>Chat</figcaption></figure>
+<figure><a href="screens/calendar.png?v=17"><img src="screens/calendar.png?v=17" alt="Calendar for checking a specific date" width="390" height="850" loading="lazy"></a><figcaption>Attendance by date</figcaption></figure>
+<figure><a href="screens/menu.png?v=17"><img src="screens/menu.png?v=17" alt="Quick actions and search" width="390" height="850" loading="lazy"></a><figcaption>Quick actions</figcaption></figure>
+<figure><a href="screens/connecting.png?v=17"><img src="screens/connecting.png?v=17" alt="Animated study illustration and CGC connection progress" width="390" height="850" loading="lazy"></a><figcaption>Connecting to CGC</figcaption></figure>
+</div>
+<p class="fine">The dark mode Subjects preview shows an upcoming contrast fix. In build 17, switch to light mode if the names are hard to read.</p>
+</section>
+<section class="guide" id="install"><div>
+<div class="eyebrow">Android 9 or newer</div><h2>Install Ember Next.</h2>
+<p>Open the signed APK on your phone. If you already use Ember Next, choose <strong>Update</strong> to keep your saved data. Build 17 installs over 1.3 Beta 3 even though the version name says 1.0.</p>
+<a class="cta" href="https://github.com/ItsPrashantPunia/study-jarvis/releases/download/ember-next-v1.0/Ember-Next-1.0-prerelease.apk">Download Ember Next 1.0 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v14m-6-6 6 6 6-6M3 17v4h18v-4"/></svg></a>
+<p>Open the sample dashboard to explore or sign in with your own CGC account.</p></div>
 <div>
-<details open><summary>What changed in 1.1?</summary><p>Ember reuses the verified dashboard and checks more student ID formats. Retry the profile check if CGC is slow, or open Ember while attendance loads. The first sync may take longer. Future visits open saved records first.</p></details>
-<details><summary>What gets shared?</summary><p>The optional leaderboard shows your display name, rank and overall attendance to anyone who joins. Names and scores are self-reported. You can use a nickname.</p>
-<p>Supabase receives your chosen name, percentage, semester and a random installation token. Leave from that phone to remove your entry. Inactive entries disappear after 30 days.</p></details>
-<details><summary>Where are my records?</summary><p>Your CGC password stays with CGC. Your saved academic records are encrypted on your phone. Only share reports or screenshots with people you trust.</p></details>
-<details><summary>Is Ember official?</summary><p>Ember is an independent student app. Data depends on what the CGC portal makes available, and some syllabus outlines are provisional. Check CGC for official records.</p></details>
-<details><summary>Verify the APK</summary><p>SHA-256</p><code>93C62279BE13531BD45D10D49BD3BD0AF6AD26DB9A42CD2A821BBDCBE313AB21</code></details>
+<details><summary>What works offline?</summary><p>Previously saved classes, attendance, notices and study materials stay available. Ember refreshes your records when connected and reuses saved profiles and subjects during routine syncs.</p></details>
+<details><summary>How is attendance calculated?</summary><p>Ember averages available subject percentages equally, including 0%. For example, 60% and 90% give an overall 75%. CGC may show a different result if it weights subjects by lecture count. A date with no records does not count as an absence.</p></details>
+<details><summary>How does automatic login work?</summary><p>For automatic login, Ember stores your ID and password encrypted on this phone and uses them to sign in to CGC. When you use the CGC verification page, Ember can save the session only. Logout clears your login, session and saved records.</p></details>
+<details><summary>Is this an official CGC app?</summary><p>Ember Next is an independent app made by Prashant Punia. Check the CGC portal for official records. Some course outlines are provisional.</p></details>
+<details><summary>Verify the download</summary><p>Ember Next 1.0 · Build 17 · SHA-256</p><code>f11dd33b4f006fe2292bd86d4a597ba02b0a819ad2e3dc36fe07a8c0ebec6436</code><p><a href="https://github.com/ItsPrashantPunia/study-jarvis/releases/tag/ember-next-v1.0">View the GitHub pre-release</a></p></details>
 </div></section>
 </main>
-<footer><span>© Prashant Punia · All rights reserved</span><a href="https://github.com/ItsPrashantPunia/study-jarvis">Release files on GitHub</a></footer>
-</body></html>
+<footer><span>© <a href="https://github.com/ItsPrashantPunia">Prashant Punia</a> · All rights reserved</span><a href="https://github.com/ItsPrashantPunia/study-jarvis/releases/tag/ember-next-v1.0">Release on GitHub ↗</a></footer>
+<dialog aria-labelledby="caption"><div class="tools"><strong id="caption" aria-live="polite"></strong><button aria-label="Close" class="close">×</button></div><img alt=""><div class="tools"><button class="prev" aria-label="Previous screenshot">←</button><span id="count"></span><button class="next" aria-label="Next screenshot">→</button></div></dialog>
+<script>
+const shots=Array.from(document.querySelectorAll('figure'));
+const filters=Array.from(document.querySelectorAll('.filters button'));
+const viewer=document.querySelector('dialog');
+const photo=viewer.querySelector('img');
+let index=0;
+function showGroup(n){
+  filters.forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)));
+  shots.forEach((el,i)=>el.hidden=Math.floor(i/4)!==n);
+}
+filters.forEach((button,n)=>button.addEventListener('click',()=>showGroup(n)));
+function display(n){
+  index=(n+shots.length)%shots.length;
+  const thumb=shots[index].querySelector('img');
+  photo.src=thumb.src;
+  photo.alt=thumb.alt;
+  document.querySelector('#caption').textContent=shots[index].querySelector('figcaption').textContent;
+  document.querySelector('#count').textContent=(index+1)+' / '+shots.length;
+}
+if(viewer.showModal){
+  shots.forEach((item,i)=>item.querySelector('a').addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    display(i);
+    viewer.showModal();
+  }));
+  viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+  viewer.querySelector('.close').onclick=()=>viewer.close();
+  viewer.querySelector('.prev').onclick=()=>display(index-1);
+  viewer.querySelector('.next').onclick=()=>display(index+1);
+  viewer.onkeydown=e=>{
+    if(e.key==='ArrowLeft')display(index-1);
+    if(e.key==='ArrowRight')display(index+1);
+  };
+  let x,y;
+  photo.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};
+  photo.ontouchend=e=>{
+    const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))display(index+(dx>0?-1:1));
+  };
+}
+showGroup(0);
+document.querySelector('.filters').hidden=false;
+</script></body></html>
