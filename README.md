@@ -2,7 +2,7 @@
 
 An independent app for CGC University, Mohali students. Made by [Prashant Punia](https://github.com/ItsPrashantPunia).
 
-**[Download Ember Next 1.0](https://github.com/ItsPrashantPunia/study-jarvis/releases/download/ember-next-v1.0/Ember-Next-1.0-prerelease.apk)** · [Website](https://itsprashantpunia.github.io/study-jarvis/) · [GitHub pre-release](https://github.com/ItsPrashantPunia/study-jarvis/releases/tag/ember-next-v1.0)
+**[Download Ember Next 1.0](https://github.com/ItsPrashantPunia/study-jarvis/releases/download/ember-next-v1.0/Ember-Next-1.0-prerelease.apk)** · [Website](https://itsprashantpunia.github.io/ember-next/) · [GitHub pre-release](https://github.com/ItsPrashantPunia/study-jarvis/releases/tag/ember-next-v1.0)
 
 Android 9 or newer · Build 17 · 1.53 MB
 
